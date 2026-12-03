@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary><b>Work projects (not open source)</b></summary>
+<summary><b>Work projects</b></summary>
 
 **Inspection robot** (my main project)
 
@@ -32,5 +32,6 @@
 
 - Fixed three problems in the code that connects the simulator to openpilot: the steering angle was converted wrong, the cameras ran at only about 15 frames per second (it should be 20), and the motion sensor (IMU) always read zero. After the fixes, the car drove 1.5 laps steadily, never more than 0.24 m from the lane center.
 - Switched to replaying recorded real-world drives: moved the image conversion to the GPU (from about 15 ms to about 2 ms per frame), and replayed turn signals and steering nudges so openpilot changes lanes in the simulation too, letting whole routes run to the end.
+- Found that the processing delay logged by the speed planner mixed seconds and nanoseconds (it came out around -8.5×10¹¹ instead of a few milliseconds); the fix was merged into openpilot ([#39210](https://github.com/commaai/openpilot/pull/39210))
 
 </details>

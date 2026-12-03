@@ -21,6 +21,12 @@ I mostly build AI agents: AI that gets real work done through tools, asks a pers
 - A vision-language model judges what the camera sees. Inspection procedures (SOPs) are written as agent skills: give it a new SOP and the robot follows the new procedure, with no code changes.
 - Evaluated with scenarios: a fallen person, a car crash with smoke, or boxes falling in a storage area, staged on different simulated sites, to see whether the robot notices and handles them according to the SOP.
 
+**Testing the openpilot driver-assistance system in simulation**
+
+- Ran openpilot, comma.ai's open-source driver-assistance system, in a driving simulator so it can be tested without a car.
+- Found and fixed three problems in the code that connects the simulator to openpilot: the steering angle was converted wrong, the cameras delivered only about 15 frames per second instead of 20, and the motion sensor (IMU) always reported zero, so the system thought the car wasn't turning and failed on curves. After the fixes, the car drove 1.5 laps steadily and never got more than 0.24 m from the lane center.
+- Switched to replaying recorded real-world drives: moved the per-frame image conversion to the GPU (from about 15 ms to about 2 ms per frame), and replayed the turn signal and steering-wheel nudge from the recording so openpilot changes lanes in the simulation too. A section that used to drift out of the lane halfway through now runs to the end.
+
 ## Open-source projects
 
 | Project | Highlights |

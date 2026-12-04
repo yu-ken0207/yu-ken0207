@@ -2,6 +2,14 @@
 
 **English** | [繁體中文](README.zh-TW.md)
 
+**Demo:** an LLM agent sends a robot on patrol in a simulated hospital through MCP tools, a vision-language model reads the camera, and the agent writes the patrol report (86 s, sped up in places).
+
+
+
+https://github.com/user-attachments/assets/a7fcd38f-c90b-4aef-ba4c-3c8a9c095044
+
+
+
 - 🤖 At work I build the AI for an inspection robot and test it in Isaac Sim: situations that are hard to stage on site, like a person who has fallen or a car crash with smoke, can be tested again and again in simulation
 - 🏢 I open-sourced [site-twin](https://github.com/yu-ken0207/site-twin): it builds an Isaac Sim scene of a real place and measures the gap between the scene and the real place
 - 🧰 I build AI agents and MCP servers that connect to the robot's navigation, camera, and incident reporting: the same tools work with a different AI model as they are

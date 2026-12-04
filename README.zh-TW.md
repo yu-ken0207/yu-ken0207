@@ -12,7 +12,8 @@ https://github.com/user-attachments/assets/57937a1c-6734-4b5a-a181-ac8f4b9ef940
 - 🏢 開源 [site-twin](https://github.com/yu-ken0207/site-twin)：把真實場地建成 Isaac Sim 模擬場景，並量出跟實際的落差
 - 🧰 平常做 AI Agent 和 MCP server，串接機器人的導航、拍照和通報：同一套工具，換一個 AI 模型也能直接用
 - 📱 也寫[手機 App](https://github.com/yu-ken0207/local-chat)，讓手機能用地端 AI 模型：對話只送到自己的電腦，也不用付費訂閱雲端服務（已收錄在 [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity)）
-  - 電腦這邊裝 [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper)，支援 Windows 和 Linux：[下載](https://github.com/yu-ken0207/local-ai-helper/releases)
+  - 電腦這邊裝 [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper)，支援 Windows 和 Linux：[下載](https://github.com/yu-ken0207/local-ai-helper/releases)<br>
+    <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-main-zh.png" height="300" alt="local-ai-helper 管理頁：已配對一支手機"></a> <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-pair-zh.png" height="300" alt="用 QR code 配對手機"></a>
 
 **常用技術：** Python、TypeScript、Go、React Native / Expo、PyTorch、Hugging Face Transformers、Unsloth、Ollama、MCP（FastMCP）、FastAPI、ROS 2、Nav2、Isaac Sim、OpenUSD、Docker
 

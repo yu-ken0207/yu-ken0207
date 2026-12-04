@@ -12,7 +12,8 @@ https://github.com/user-attachments/assets/a7fcd38f-c90b-4aef-ba4c-3c8a9c095044
 - 🏢 I open-sourced [site-twin](https://github.com/yu-ken0207/site-twin): it builds an Isaac Sim scene of a real place and measures the gap between the scene and the real place
 - 🧰 I build AI agents and MCP servers that connect to the robot's navigation, camera, and incident reporting: the same tools work with a different AI model as they are
 - 📱 I also build [a phone app](https://github.com/yu-ken0207/local-chat) that lets your phone use local AI models: chats go only to your own computer, and there is no cloud subscription to pay for (listed in [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity))
-  - On the computer it uses [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper), for Windows and Linux: [download](https://github.com/yu-ken0207/local-ai-helper/releases)
+  - On the computer it uses [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper), for Windows and Linux: [download](https://github.com/yu-ken0207/local-ai-helper/releases)<br>
+    <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-main-en.png" height="300" alt="local-ai-helper admin page with a paired phone"></a> <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-pair-en.png" height="300" alt="Pairing a phone with a QR code"></a>
 
 **Tools:** Python, TypeScript, Go, React Native / Expo, PyTorch, Hugging Face Transformers, Unsloth, Ollama, MCP (FastMCP), FastAPI, ROS 2, Nav2, Isaac Sim, OpenUSD, Docker
 

@@ -11,6 +11,7 @@ https://github.com/user-attachments/assets/57937a1c-6734-4b5a-a181-ac8f4b9ef940
 - 🤖 工作上在做巡檢機器人的 AI，用 Isaac Sim 測試：有人倒地、車禍冒煙這類現場很難安排的狀況，在模擬裡可以反覆測
 - 🏢 開源 [site-twin](https://github.com/yu-ken0207/site-twin)：把真實場地建成 Isaac Sim 模擬場景，並量出跟實際的落差
 - 🧰 平常做 AI Agent 和 MCP server，串接機器人的導航、拍照和通報：同一套工具，換一個 AI 模型也能直接用
+- 🔧 送給開源機器人專案的修正：[commaai/openpilot#39210](https://github.com/commaai/openpilot/pull/39210)（已合併）修正速度規劃器記錄的延遲把秒和奈秒混在一起；[ros-navigation/navigation2#6906](https://github.com/ros-navigation/navigation2/pull/6906)（審查中）Nav2 兩個 navigator 預設用同一個連接埠，開 Groot 監看時 Nav2 會啟動失敗
 - 📱 也寫[手機 App](https://github.com/yu-ken0207/local-chat)，讓手機能用地端 AI 模型：對話只送到自己的電腦，也不用付費訂閱雲端服務（已收錄在 [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity)）
   - 電腦這邊裝 [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper)，支援 Windows 和 Linux：[下載](https://github.com/yu-ken0207/local-ai-helper/releases)<br>
     <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-main-zh.png" height="300" alt="local-ai-helper 管理頁：已配對一支手機"></a> <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-pair-zh.png" height="300" alt="用 QR code 配對手機"></a>

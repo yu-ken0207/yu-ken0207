@@ -11,10 +11,17 @@ https://github.com/user-attachments/assets/a7fcd38f-c90b-4aef-ba4c-3c8a9c095044
 - 🤖 At work I build the AI for an inspection robot and test it in Isaac Sim: situations that are hard to stage on site, like a person who has fallen or a car crash with smoke, can be tested again and again in simulation
 - 🏢 I open-sourced [site-twin](https://github.com/yu-ken0207/site-twin): it builds an Isaac Sim scene of a real place and measures the gap between the scene and the real place
 - 🧰 I build AI agents and MCP servers that connect to the robot's navigation, camera, and incident reporting: the same tools work with a different AI model as they are
-- 🔧 Fixes I sent to open-source robotics projects: [commaai/openpilot#39210](https://github.com/commaai/openpilot/pull/39210) (merged) fixed a seconds/nanoseconds mix-up in the delay the speed planner logs; [ros-navigation/navigation2#6906](https://github.com/ros-navigation/navigation2/pull/6906) (in review): two Nav2 navigators defaulted to the same port, so Nav2 failed to start with Groot monitoring on
+- 🔧 Fixes I sent to open-source robotics projects, all merged:
+  - [commaai/openpilot#39210](https://github.com/commaai/openpilot/pull/39210): the delay the speed planner logs mixed up seconds and nanoseconds
+  - [ros-navigation/navigation2#6906](https://github.com/ros-navigation/navigation2/pull/6906) (also backported to Lyrical): two Nav2 navigators defaulted to the same port, so Nav2 failed to start with Groot monitoring on
+  - [ros-navigation/docs.nav2.org#1018](https://github.com/ros-navigation/docs.nav2.org/pull/1018), [#1019](https://github.com/ros-navigation/docs.nav2.org/pull/1019): parameter names and defaults in the Nav2 docs did not match the code
 - 📱 I also build [a phone app](https://github.com/yu-ken0207/local-chat) that lets your phone use local AI models: chats go only to your own computer, and there is no cloud subscription to pay for (listed in [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity))
-  - On the computer it uses [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper), for Windows and Linux: [download](https://github.com/yu-ken0207/local-ai-helper/releases)<br>
+  - On the computer it uses [local-ai-helper](https://github.com/yu-ken0207/local-ai-helper), for Windows and Linux: [download](https://github.com/yu-ken0207/local-ai-helper/releases)
+    <details><summary>Screenshots</summary>
+
     <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-main-en.png" height="300" alt="local-ai-helper admin page with a paired phone"></a> <a href="https://github.com/yu-ken0207/local-ai-helper"><img src="https://raw.githubusercontent.com/yu-ken0207/local-ai-helper/main/docs/images/admin-pair-en.png" height="300" alt="Pairing a phone with a QR code"></a>
+
+    </details>
 
 **Tools:** Python, TypeScript, Go, React Native / Expo, PyTorch, Hugging Face Transformers, Unsloth, Ollama, MCP (FastMCP), FastAPI, ROS 2, Nav2, Isaac Sim, OpenUSD, Docker
 

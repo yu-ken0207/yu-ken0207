@@ -3,6 +3,7 @@
 **English** | [繁體中文](README.zh-TW.md)
 
 - 🤖 At work I build the AI for an inspection robot and test it in Isaac Sim: situations that are hard to stage on site, like a person who has fallen or a car crash with smoke, can be tested again and again in simulation
+- 🏢 I open-sourced [site-twin](https://github.com/yu-ken0207/site-twin): it builds an Isaac Sim scene of a real place and measures the gap between the scene and the real place
 - 🧰 I build AI agents and MCP servers that connect to the robot's navigation, camera, and incident reporting: the same tools work with a different AI model as they are
 - 📱 I also build [a phone app](https://github.com/yu-ken0207/local-chat) that lets your phone use local AI models: chats go only to your own computer, and there is no cloud subscription to pay for (listed in [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity))
 

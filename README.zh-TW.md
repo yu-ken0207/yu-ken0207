@@ -4,7 +4,7 @@
 
 - 🤖 工作上在做巡檢機器人的 AI，用 Isaac Sim 測試：有人倒地、車禍冒煙這類現場很難安排的狀況，在模擬裡可以反覆測
 - 🧰 平常做 AI Agent 和 MCP server，串接機器人的導航、拍照和通報：同一套工具，換一個 AI 模型也能直接用
-- 📱 也寫手機 App，讓手機能用地端 AI 模型：對話只送到自己的電腦，也不用付費訂閱雲端服務
+- 📱 也寫[手機 App](https://github.com/yu-ken0207/local-chat)，讓手機能用地端 AI 模型：對話只送到自己的電腦，也不用付費訂閱雲端服務（已收錄在 [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps#productivity)）
 
 **常用技術：** Python、TypeScript、Go、React Native / Expo、PyTorch、Hugging Face Transformers、Unsloth、Ollama、MCP（FastMCP）、FastAPI、ROS 2、Docker
 

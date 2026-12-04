@@ -2,6 +2,14 @@
 
 [English](README.md) | **繁體中文**
 
+**展示影片：** LLM Agent 透過 MCP 工具派機器人在模擬醫院巡檢，視覺語言模型判讀相機畫面，最後自動產出巡檢報告（86 秒，部分快轉）。
+
+
+
+https://github.com/user-attachments/assets/57937a1c-6734-4b5a-a181-ac8f4b9ef940
+
+
+
 - 🤖 工作上在做巡檢機器人的 AI，用 Isaac Sim 測試：有人倒地、車禍冒煙這類現場很難安排的狀況，在模擬裡可以反覆測
 - 🏢 開源 [site-twin](https://github.com/yu-ken0207/site-twin)：把真實場地建成 Isaac Sim 模擬場景，並量出跟實際的落差
 - 🧰 平常做 AI Agent 和 MCP server，串接機器人的導航、拍照和通報：同一套工具，換一個 AI 模型也能直接用

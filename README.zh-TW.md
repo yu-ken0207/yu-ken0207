@@ -4,8 +4,6 @@
 
 **展示影片：** LLM Agent 透過 MCP 工具派機器人在模擬醫院巡檢，視覺語言模型判讀相機畫面，最後自動產出巡檢報告（86 秒，部分快轉）。
 
-
-
 https://github.com/user-attachments/assets/57937a1c-6734-4b5a-a181-ac8f4b9ef940
 
 

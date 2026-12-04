@@ -4,8 +4,6 @@
 
 **Demo:** an LLM agent sends a robot on patrol in a simulated hospital through MCP tools, a vision-language model reads the camera, and the agent writes the patrol report (86 s, sped up in places).
 
-
-
 https://github.com/user-attachments/assets/a7fcd38f-c90b-4aef-ba4c-3c8a9c095044
 
 
